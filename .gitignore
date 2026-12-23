@@ -1,0 +1,14 @@
+# Power BI temporary and local backup files
+*.pbit
+*.pbix~
+*.pbix.autosave
+*.tmp
+
+# Desktop and operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
